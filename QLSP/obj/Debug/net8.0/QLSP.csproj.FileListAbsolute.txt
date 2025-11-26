@@ -1,0 +1,14 @@
+C:\Users\LENOVO\OneDrive\Máy tính\Manage_product\QLSP\bin\Debug\net8.0\QLSP.exe
+C:\Users\LENOVO\OneDrive\Máy tính\Manage_product\QLSP\bin\Debug\net8.0\QLSP.deps.json
+C:\Users\LENOVO\OneDrive\Máy tính\Manage_product\QLSP\bin\Debug\net8.0\QLSP.runtimeconfig.json
+C:\Users\LENOVO\OneDrive\Máy tính\Manage_product\QLSP\bin\Debug\net8.0\QLSP.dll
+C:\Users\LENOVO\OneDrive\Máy tính\Manage_product\QLSP\bin\Debug\net8.0\QLSP.pdb
+C:\Users\LENOVO\OneDrive\Máy tính\Manage_product\QLSP\obj\Debug\net8.0\QLSP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\OneDrive\Máy tính\Manage_product\QLSP\obj\Debug\net8.0\QLSP.AssemblyInfoInputs.cache
+C:\Users\LENOVO\OneDrive\Máy tính\Manage_product\QLSP\obj\Debug\net8.0\QLSP.AssemblyInfo.cs
+C:\Users\LENOVO\OneDrive\Máy tính\Manage_product\QLSP\obj\Debug\net8.0\QLSP.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\OneDrive\Máy tính\Manage_product\QLSP\obj\Debug\net8.0\QLSP.dll
+C:\Users\LENOVO\OneDrive\Máy tính\Manage_product\QLSP\obj\Debug\net8.0\refint\QLSP.dll
+C:\Users\LENOVO\OneDrive\Máy tính\Manage_product\QLSP\obj\Debug\net8.0\QLSP.pdb
+C:\Users\LENOVO\OneDrive\Máy tính\Manage_product\QLSP\obj\Debug\net8.0\QLSP.genruntimeconfig.cache
+C:\Users\LENOVO\OneDrive\Máy tính\Manage_product\QLSP\obj\Debug\net8.0\ref\QLSP.dll
